@@ -20,7 +20,6 @@
 ```console
 $ whoami
 6ickzone  "Where creativity, exploitation, and expression collide"
-          Linux ∿ coffee ∿ chaos
 
 $ cat /etc/stack
 lang    PHP · TypeScript · Python · Shell · Hack · HTML · CSS
