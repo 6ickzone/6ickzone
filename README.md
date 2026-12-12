@@ -91,7 +91,7 @@ tools/  scrapers/  security/  experiments/
 
 ## ⛧ Stats
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=6ickzone&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D0221&title_color=FF2D9B&icon_color=FF2D9B&text_color=C9C1E0&border_color=2A0B3F&hide_border=true&border_radius=14" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=6ickzone&show_icons=true&bg_color=0D0221&title_color=FF2D9B&icon_color=FF2D9B&text_color=C9C1E0&border_color=2A0B3F&hide_border=true&border_radius=14" alt="stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=6ickzone&layout=compact&langs_count=8&bg_color=0D0221&title_color=FF2D9B&text_color=C9C1E0&border_color=2A0B3F&hide_border=true&border_radius=14" alt="top languages" />
 
 <br />
@@ -109,8 +109,8 @@ tools/  scrapers/  security/  experiments/
 ## ⛧ Contribution Snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/6ickzone/6ickzone/blob/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://github.com/6ickzone/6ickzone/blob/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6ickzone/6ickzone/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/6ickzone/6ickzone/output/github-snake.svg" />
 </picture>
 
 </div>
