@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.jpg" alt="6ickzone — code, create, conquer" width="100%" />
+  <img src="assets/6ickzone.png" alt="6ickzone — code, create, conquer" width="100%" />
 </div>
 
 <br />
