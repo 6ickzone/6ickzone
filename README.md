@@ -11,7 +11,6 @@
 <div align="center">
   <a href="https://6ickzone.site"><img src="https://img.shields.io/badge/website-6ickzone.site-FF2D9B?style=for-the-badge&labelColor=0D0221" alt="website" /></a>
   <a href="https://linktr.ee/6ickzone"><img src="https://img.shields.io/badge/linktree-6ickzone-FF2D9B?style=for-the-badge&labelColor=0D0221&logo=linktree&logoColor=FF2D9B" alt="linktree" /></a>
-  <a href="https://github.com/6ickzone.gpg"><img src="https://img.shields.io/badge/gpg-public%20key-FF2D9B?style=for-the-badge&labelColor=0D0221&logo=gnuprivacyguard&logoColor=FF2D9B" alt="gpg key" /></a>
   <img src="https://komarev.com/ghpvc/?username=6ickzone&style=for-the-badge&color=FF2D9B&label=PROFILE+VIEWS" alt="profile views" />
 </div>
 
@@ -114,16 +113,6 @@ tools/  scrapers/  security/  experiments/
 </picture>
 
 </div>
-
-<div align="center">
-
-## ⛧ Public Key
-
-</div>
-
-```bash
-$ curl -s https://github.com/6ickzone.gpg | gpg --import
-```
 
 <div align="center">
 
